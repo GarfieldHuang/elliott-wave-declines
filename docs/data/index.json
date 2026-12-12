@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T11:39+00:00",
+ "built": "2026-12-12T11:54+00:00",
  "indices": [
   {
    "id": "TWII",
@@ -13,24 +13,24 @@
    "id": "SOX",
    "name": "費城半導體指數",
    "en": "PHLX Semiconductor (SOX)",
-   "last_date": "2026-12-10",
-   "last": 8794.95,
+   "last_date": "2026-12-11",
+   "last": 9167.84,
    "episodes": 10
   },
   {
    "id": "NDX",
    "name": "那斯達克 100",
    "en": "Nasdaq-100 (NDX)",
-   "last_date": "2026-12-10",
-   "last": 25980.12,
+   "last_date": "2026-12-11",
+   "last": 26312.85,
    "episodes": 14
   },
   {
    "id": "GSPC",
    "name": "標普 500",
    "en": "S&P 500",
-   "last_date": "2026-12-10",
-   "last": 7046.57,
+   "last_date": "2026-12-11",
+   "last": 7066.17,
    "episodes": 8
   }
  ]
